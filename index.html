@@ -78,6 +78,8 @@ h1{font-size:clamp(50px,10.4vw,164px);line-height:.94;letter-spacing:-.025em}
 .night .in-w{container-type:inline-size}
 .pics button{padding:0;border-radius:0;background:#231f3b;overflow:hidden;position:relative;flex:var(--r) 1 calc(var(--r)*var(--h));aspect-ratio:var(--r)}
 .pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.js .pics:not(.all) button:nth-child(n+16){display:none}
+.more{display:none;margin:28px auto 0;background:var(--gold);color:var(--ink)}.js .more{display:block}.js .more[hidden]{display:none}
 .pics button:hover img{transform:scale(1.03)}
 dialog{border:0;padding:0;background:none;max-width:96vw;max-height:96vh;color:#fff}
 dialog::backdrop{background:rgba(12,10,24,.94)}
@@ -224,7 +226,25 @@ body{font-size:10pt;line-height:1.42;overflow:visible}.w{padding:0;max-width:non
 <button type="button" style="--r:1.333" data-c="First light over Lembang after a night of measurements, November 2026" data-f="img/g/lembang.jpg"><img src="img/g/lembang-s.jpg" width="1000" height="750" loading="lazy" alt="Orange dawn behind a mountain with trees in silhouette"></button>
 <button type="button" style="--r:0.750" data-c="Batu Caves, Malaysia, July 2025" data-f="img/g/batu.jpg"><img src="img/g/batu-s.jpg" width="630" height="840" loading="lazy" alt="Tall golden statue seen from below against a violet sky"></button>
 <button type="button" style="--r:0.750" data-c="Telescope out of the car boot, near Yogyakarta, September 2026" data-f="img/g/scope.jpg"><img src="img/g/scope-s.jpg" width="630" height="840" loading="lazy" alt="Telescope on a tripod in red and pink light beside an open car at dusk"></button>
+<button type="button" style="--r:1.496" data-c="The Milky Way, August 2022" data-f="img/g/milkyway.jpg"><img src="img/g/milkyway-s.jpg" width="1000" height="668" loading="lazy" alt="Dense stars and the glow of the Milky Way above dark leaves"></button>
+<button type="button" style="--r:0.750" data-c="Morning on the Sunda Strait ferry, March 2026" data-f="img/g/ferry.jpg"><img src="img/g/ferry-s.jpg" width="630" height="840" loading="lazy" alt="Sunlit clouds over calm sea, framed by the green steel of a ferry"></button>
+<button type="button" style="--r:0.750" data-c="Mist climbing out of the crater, Kawah Putih, April 2025" data-f="img/g/mist.jpg"><img src="img/g/mist-s.jpg" width="630" height="840" loading="lazy" alt="Bare black trees in blue mist above a pale lake"></button>
+<button type="button" style="--r:0.750" data-c="Under the dome at Bosscha Observatory, November 2025" data-f="img/g/dome.jpg"><img src="img/g/dome-s.jpg" width="630" height="840" loading="lazy" alt="Bright red floor and dome with a large white telescope and a row of visitors far away"></button>
+<button type="button" style="--r:0.750" data-c="The Moon behind the clouds, North Sumatra, May 2026" data-f="img/g/moonlit.jpg"><img src="img/g/moonlit-s.jpg" width="630" height="840" loading="lazy" alt="Purple night sky with moonlit clouds over a long white building"></button>
+<button type="button" style="--r:0.750" data-c="A flower that opens at night, Metro, Lampung, April 2024" data-f="img/g/flower.jpg"><img src="img/g/flower-s.jpg" width="630" height="840" loading="lazy" alt="White flower with thin pointed petals against a dark garden"></button>
+<button type="button" style="--r:0.750" data-c="Petronas Towers, Kuala Lumpur, July 2025" data-f="img/g/towers.jpg"><img src="img/g/towers-s.jpg" width="630" height="840" loading="lazy" alt="Two bright steel towers against a black sky, seen from below"></button>
+<button type="button" style="--r:0.750" data-c="Steam vents on Mount Papandayan, West Java, August 2024" data-f="img/g/steam.jpg"><img src="img/g/steam-s.jpg" width="630" height="840" loading="lazy" alt="Columns of white steam rising from a rocky crater"></button>
+<button type="button" style="--r:0.562" data-c="Face to face at the aquarium, Kuala Lumpur, July 2025" data-f="img/g/shark.jpg"><img src="img/g/shark-s.jpg" width="472" height="840" loading="lazy" alt="A shark passing overhead in blue water with small fish below"></button>
+<button type="button" style="--r:0.750" data-c="The first bite of the eclipse, Bandung, September 2025" data-f="img/g/bite.jpg"><img src="img/g/bite-s.jpg" width="630" height="840" loading="lazy" alt="Full Moon with a dark curved shadow over its lower right edge"></button>
+<button type="button" style="--r:0.750" data-c="Sunrise on Mount Papandayan, West Java, August 2024" data-f="img/g/papandayan.jpg"><img src="img/g/papandayan-s.jpg" width="630" height="840" loading="lazy" alt="Orange and violet sky over a small hut and a mountain slope"></button>
+<button type="button" style="--r:1.333" data-c="Clouds building over the beach, Bali, November 2026" data-f="img/g/bali.jpg"><img src="img/g/bali-s.jpg" width="1000" height="750" loading="lazy" alt="Large white clouds over a wide empty beach"></button>
+<button type="button" style="--r:0.750" data-c="He kept up with the horse, Palabuhanratu, November 2025" data-f="img/g/run.jpg"><img src="img/g/run-s.jpg" width="630" height="840" loading="lazy" alt="A rider on a horse and a man running beside it along a grey beach"></button>
+<button type="button" style="--r:0.750" data-c="First minutes of 2025, Bandung" data-f="img/g/spark.jpg"><img src="img/g/spark-s.jpg" width="630" height="840" loading="lazy" alt="A sparkler throwing white stars of light in the dark"></button>
+<button type="button" style="--r:1.333" data-c="Rice fields after sunrise, December 2026" data-f="img/g/rice.jpg"><img src="img/g/rice-s.jpg" width="1000" height="750" loading="lazy" alt="Bright green rice fields with misty hills behind"></button>
+<button type="button" style="--r:0.750" data-c="Satay and soup for the whole table, Bandung, November 2024" data-f="img/g/sate.jpg"><img src="img/g/sate-s.jpg" width="630" height="840" loading="lazy" alt="Plates of satay and bowls of clear soup seen from above"></button>
+<button type="button" style="--r:0.750" data-c="Strawberries near Ciwidey, West Java, December 2023" data-f="img/g/berry.jpg"><img src="img/g/berry-s.jpg" width="630" height="840" loading="lazy" alt="Two ripe strawberries hanging beside green ones"></button>
 </div></div>
+<button id="more" class="more" type="button">Show 17 more</button>
 </div></section>
 
 <section class="cv" id="cv"><div class="w">
@@ -333,11 +353,13 @@ addEventListener('beforeprint',()=>parts.forEach(p=>p.open=true));addEventListen
 
 // Photos
 const box=$('box'),shots=[...$('pics').children],big=box.querySelector('img');let at=0;
+const all=()=>{$('pics').classList.add('all');$('more').hidden=true};
+$('more').addEventListener('click',()=>{all();shots[15].focus({preventScroll:true})});
 const show=i=>{at=(i+shots.length)%shots.length;const b=shots[at];big.src=b.dataset.f;big.alt=b.querySelector('img').alt;
   box.querySelector('span').textContent=b.dataset.c;new Image().src=shots[(at+1)%shots.length].dataset.f};
 $('pics').addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(shots.indexOf(b));box.showModal()}});
 box.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.dataset.go)show(at+ +b.dataset.go);else if(b||e.target===box)box.close()});
-box.addEventListener('close',()=>shots[at].focus({preventScroll:true}));
+box.addEventListener('close',()=>{if(at>14)all();shots[at].focus()});
 box.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1)});
 let sx=0;big.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
 big.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>45)show(at+(d<0?1:-1))});
