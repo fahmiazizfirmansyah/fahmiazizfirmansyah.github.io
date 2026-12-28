@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fahmi Aziz Firmansyah</title>
+<meta name="claude:search" content="Personal website of an astronomy student from Lampung, Indonesia. Tells who he is, where he comes from, what he teaches and studies, and holds a full CV and contact details. Opens on a Milky Way photo where visitors tap the sky to count stars. Dusk violet and gold. Also a portfolio, about me page, resume or homepage.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fahmi Aziz Firmansyah, astronomy student from Lampung, Indonesia. Radio telescopes, teaching, photographs and CV.">
+<link rel="canonical" href="https://fahmiazizfirmansyah.github.io/">
+<meta name="theme-color" content="#2a2540">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fahmiazizfirmansyah.github.io/">
+<meta property="og:title" content="Fahmi Aziz Firmansyah">
+<meta property="og:description" content="I grew up counting stars in Lampung. I still have not finished.">
+<meta property="og:image" content="https://fahmiazizfirmansyah.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232a2540'/%3E%3Cpath d='M16 4l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='%23f0bd4e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{color-scheme:light;--dusk:#2a2540;--lilac:#e4e0f2;--gold:#f0bd4e;--ink:#231f33;--soft:#5b556e;--line:#d8d3e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.6 Figtree,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;margin:0;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(36px,5.4vw,72px)}
+h3{font-size:20px;font-weight:600;line-height:1.3;margin:0}
+p{margin:0 0 1em;max-width:60ch}p:last-child{margin-bottom:0}
+img{display:block;width:100%;height:auto}
+figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:10px;line-height:1.45}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button{font:600 16px Figtree,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:3px;cursor:pointer}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,20px)}
+section{padding-block:clamp(72px,10vw,150px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:9;background:#fff;padding:10px 16px}
+
+nav{position:fixed;z-index:5;inset:0 0 auto;display:flex;gap:clamp(14px,2.4vw,34px);justify-content:flex-end;padding:4px max(5vw,20px);color:#fff;font-weight:500;font-size:16px;transition:background .25s}
+nav.on{background:var(--dusk)}
+nav a{padding:10px 0;min-height:44px;text-decoration:none}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:7px}
+
+.sky{position:relative;height:100vh;height:100svh;min-height:600px;max-height:1100px;background:#5b5570;color:#fff;overflow:hidden;cursor:crosshair}
+.sky .bg,.sky .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:47% 100%}
+.sky .bg{transform-origin:47% 85%}
+.sky .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(30,25,52,.62),rgba(30,25,52,.12) 62%,transparent)}
+.sky svg{position:absolute;inset:0;width:100%;height:100%}
+.sky .t{position:relative;pointer-events:none;padding-top:clamp(84px,13vh,150px)}
+h1{font-size:clamp(50px,10.4vw,164px);line-height:.94;letter-spacing:-.025em}
+.sky p{font-size:clamp(19px,2vw,26px);line-height:1.4;margin:clamp(18px,3vh,32px) 0 0;max-width:26em;text-wrap:balance}
+.sky .c{position:absolute;right:max(5vw,20px);bottom:22px;display:flex;align-items:center;gap:14px;font-size:16px;font-weight:500;text-shadow:0 1px 6px #1e1934}
+.sky .c button{background:#fff;color:var(--ink)}
+
+.hi .w{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,7vw,110px);align-items:center}
+.hi .big{font-size:clamp(20px,1.9vw,25px);line-height:1.5}
+.hi h2{margin-bottom:.5em}
+
+.way{background:var(--dusk);color:#fff}
+.way p{color:#cfc8e4}
+.stars{position:relative;list-style:none;margin:clamp(20px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:0 24px}
+.stars svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stars li{position:relative;padding-top:var(--y)}
+.stars i{display:block;width:18px;height:18px;border-radius:50%;background:var(--gold);margin-bottom:18px}
+.stars .next i{background:var(--dusk);border:3px solid var(--gold)}
+.stars h3{font:400 25px/1.1 "Young Serif",Georgia,serif}
+.stars time{display:block;color:var(--gold);font-weight:500;font-size:16px;margin:6px 0 8px}
+.stars p{font-size:16px;line-height:1.5}
+
+.do article{display:grid;grid-template-columns:6fr 5fr;gap:clamp(28px,6vw,90px);align-items:center;margin-top:clamp(56px,8vw,120px)}
+.do article:nth-of-type(even)>figure{order:2}
+.do article:nth-of-type(even){grid-template-columns:5fr 6fr}
+.do h3{font:400 clamp(27px,3vw,40px)/1.1 "Young Serif",Georgia,serif;margin-bottom:.6em}
+
+.night{background:#17142a;color:#fff;padding-bottom:clamp(40px,5vw,72px)}
+.night p{color:#cfc8e4}
+.pics{display:grid;grid-template-columns:4fr 3fr;grid-template-rows:1fr 1fr auto;gap:10px;margin-top:44px}
+.pics button{padding:0;border-radius:0;background:none;overflow:hidden;position:relative;aspect-ratio:16/10}
+.pics button:nth-child(2){grid-row:1/3;grid-column:2;aspect-ratio:auto}
+.pics button:nth-child(4){grid-column:1/3;aspect-ratio:21/9}
+.pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pics button:hover img{transform:scale(1.03)}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:96vh;color:#fff}
+dialog::backdrop{background:rgba(12,10,24,.94)}
+dialog img{width:auto;max-width:94vw;max-height:84vh;margin:auto}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px}
+dialog button{background:#fff;color:var(--ink)}
+
+.top{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;margin-bottom:clamp(28px,4vw,52px)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:3px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;text-decoration:none}.btn:hover{text-decoration:underline}
+.part{padding:28px 0;border-top:1px solid var(--line)}
+.part summary{list-style:none}.part summary::-webkit-details-marker{display:none}
+@media(min-width:761px){.part{position:relative}.part summary{position:absolute;width:24%;pointer-events:none}.part ul{margin-left:26%!important}}
+.part h3{font-size:19px}
+.part ul{list-style:none;margin:0;padding:0}
+.part li{display:grid;grid-template-columns:132px 1fr;gap:0 24px;padding-bottom:14px;font-size:17px;line-height:1.5}
+.part li:last-child{padding-bottom:0}
+.part time{color:var(--soft)}
+.part small{display:block;font-size:16px;color:var(--soft)}
+
+footer{background:var(--gold);color:var(--ink)}
+footer .w{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,5vw,80px);align-items:center;padding-block:clamp(72px,10vw,140px)}
+footer img{aspect-ratio:5/6;object-fit:cover;object-position:50% 15%}
+footer .mail{font:400 clamp(15px,3.1vw,40px)/1.15 "Young Serif",Georgia,serif;display:inline-block;margin:.7em 0 .5em;overflow-wrap:anywhere}
+footer .l{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;font-weight:500}
+footer button{background:var(--ink);color:#fff}
+
+@media(max-width:900px){
+.stars{grid-template-columns:minmax(0,1fr);gap:34px}
+.stars li{padding:0 0 0 calc(34px + var(--x))}.stars i{position:absolute;left:var(--x);top:5px;margin:0}
+}
+@media(max-width:760px){
+footer .w{grid-template-columns:minmax(0,1fr)}footer .mail{font-size:4.8vw}
+body{font-size:17px}
+.hi .w,.do article,.do article:nth-of-type(even){grid-template-columns:minmax(0,1fr)}
+.do article:nth-of-type(even)>figure{order:0}
+nav{justify-content:space-between;font-size:15px}
+.part{padding:0}.part summary{display:flex;justify-content:space-between;align-items:center;min-height:60px;cursor:pointer}
+.part summary::after{content:"+";font-size:26px;font-weight:400;color:var(--soft)}.part[open] summary::after{content:"\2212"}
+.part ul{padding:4px 0 26px}
+.pics{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+.pics button:nth-child(1){grid-column:1/3}.pics button:nth-child(2){grid-row:auto;grid-column:1/3;aspect-ratio:4/5}
+.pics button:nth-child(3){grid-column:1/3}.pics button:nth-child(4){aspect-ratio:16/10}
+}
+@media(max-width:480px){.part li{grid-template-columns:112px 1fr;gap:0 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+/* Motion: the sky settles once, the route draws itself, photos uncover. Text never waits. */
+@media(prefers-reduced-motion:no-preference){
+.sky .bg{animation:settle 2.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{transform:scale(1.07)}}
+.sky circle{animation:pop .45s cubic-bezier(.3,1.6,.6,1);transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{transform:scale(0)}}
+.stars i{transition:transform .4s cubic-bezier(.3,1.5,.6,1);transition-delay:calc(var(--n)*.28s)}
+.stars line{transition:stroke-dashoffset .3s linear,opacity .1s;transition-delay:calc(var(--n)*.28s + .12s)}
+.js .stars.wait i{transform:scale(0);transition:none}
+.js .stars.wait line{stroke-dashoffset:var(--d);opacity:0;transition:none}
+.js .see{clip-path:inset(0 0 100% 0)}
+.js .see.in{clip-path:inset(0);transition:clip-path .9s cubic-bezier(.2,.7,.2,1)}
+}
+@media print{
+@page{size:A4;margin:16mm 17mm}
+nav,.sky,.hi,.way,.do,.night,.skip,.btn,dialog,footer{display:none!important}
+body{font-size:10pt;line-height:1.42;overflow:visible}.w{padding:0;max-width:none}section{padding:0}
+.top{display:block;margin:0 0 5mm}.top h2{font-size:0}.top h2::before{content:"Fahmi Aziz Firmansyah";font-size:23pt}
+.top::after{content:"Bandung, Indonesia   |   fahmiazizfirmansyah@gmail.com   |   ORCID 0009-0009-1341-0707";display:block;margin-top:2mm;font-size:9.5pt;color:var(--soft)}
+.part{padding:3.2mm 0;position:relative}.part summary{position:absolute;width:24%;display:block;min-height:0}.part summary::after{content:none!important}.part h3{font-size:10.5pt}.part ul{margin-left:25%!important;padding:0}
+.part li{font-size:9.6pt;padding-bottom:1.7mm;grid-template-columns:25mm 1fr;gap:0 4mm;break-inside:avoid;line-height:1.4}.part small{font-size:8.8pt}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#me">Skip to content</a>
+<nav aria-label="Sections"><a href="#me">Me</a><a href="#work">What I do</a><a href="#photos">Photos</a><a href="#cv">CV</a><a href="#hello">Contact</a></nav>
+
+<header class="sky" id="sky">
+<picture class="bg"><source media="(max-aspect-ratio:3/5)" srcset="img/milkyway-tall.jpg"><img src="img/milkyway.jpg" width="2400" height="1602" fetchpriority="high" alt="A person standing in a field at night, looking up at the Milky Way"></picture>
+<svg aria-hidden="true"></svg>
+<div class="w t"><h1>Fahmi Aziz Firmansyah</h1>
+<p>I grew up counting stars in Lampung.<br>I still have not finished.</p></div>
+<div class="c"><span id="count">Tap the sky and count with me</span><button id="wipe" type="button" hidden>Start over</button></div>
+</header>
+
+<main>
+<section class="hi" id="me"><div class="w">
+<figure class="fig"><img src="img/me.jpg" width="1200" height="1481" alt="Fahmi in a green hoodie and glasses, smiling on a low sofa"></figure>
+<div class="big">
+<h2>Hi, I’m Fahmi.</h2>
+<p>I am an astronomy student in Bandung, Indonesia. Home is Metro, a small city in Lampung on the island of Sumatra. The nights there were dark, the sky was full, and I was a kid with too many questions.</p>
+<p>These days I work with radio telescopes, coach younger students, and help run public astronomy events. When I get a few free days I travel with a camera and eat whatever the locals are eating.</p>
+<p>I hope to become a researcher who builds instruments, and then to help radio astronomy grow at home, where it is only just starting.</p>
+</div>
+</div></section>
+
+<section class="way"><div class="w">
+<h2>How I got here</h2>
+<ol class="stars" id="stars">
+<li style="--y:150px;--x:0px"><i></i><h3>Metro</h3><time>Childhood</time><p>Dark skies and a lot of looking up.</p></li>
+<li style="--y:60px;--x:26px"><i></i><h3>Bandar Lampung</h3><time>2020 to 2023</time><p>High school, and a gold medal at the national astronomy olympiad.</p></li>
+<li style="--y:120px;--x:8px"><i></i><h3>Bandung</h3><time>Since 2023</time><p>Moved to Java to study astronomy at ITB.</p></li>
+<li style="--y:10px;--x:34px"><i></i><h3>Kuala Lumpur</h3><time>November 2026</time><p>Gave a talk to astronomers from across Southeast Asia.</p></li>
+<li class="next" data-from="2027-06-01" style="--y:90px;--x:14px"><i></i><h3>Castel Gandolfo</h3><time>May 2027</time><p>Four weeks at the Vatican Observatory Summer School.</p></li>
+<li class="next" data-from="2027-10-01" style="--y:30px;--x:30px"><i></i><h3>Canberra</h3><time>July 2027</time><p>Three months at the Australian National University, measuring how far away galaxies are.</p></li>
+</ol>
+</div></section>
+
+<section class="do" id="work"><div class="w">
+<h2>What I do all day</h2>
+<article>
+<figure><img src="img/horn.jpg" width="1200" height="900" loading="lazy" alt="Horn antenna on a tripod beside a red and white hut at Bosscha Observatory"><figcaption>Listening for interference at Bosscha Observatory, Lembang.</figcaption></figure>
+<div><h3>I chase noise</h3>
+<p>Radio telescopes pick up phones, routers and radar along with the sky. My thesis is about removing that noise at the ITB-Bosscha VLBI Station without harming the real signal.</p>
+<p>In November I spent days hunting one mysterious burst. It was coming from my own laptop. Now my own gear is the first thing I check.</p></div>
+</article>
+<article>
+<figure><img src="img/liwa.jpg" width="1010" height="1020" loading="lazy" alt="Fahmi in a green ITB jacket and glasses, smiling mid sentence at the front of a school hall"><figcaption>Talking with students at SMAN 1 Liwa, West Lampung, May 2025.</figcaption></figure>
+<div><h3>I teach</h3>
+<p>Since 2021 I have coached high school students for the astronomy olympiad, the same competition that gave me a gold medal in 2022. We start with logarithms and end up working out how hot a star is from its light.</p>
+<p>In 2025 our small ITB team crossed back to Lampung and met 119 students at two high schools far from the big cities. We talked about getting into university, and about why it is meant for them too.</p>
+<p>On campus I assist the radio practicum, where students turn a laptop and an antenna into a small radio observatory.</p></div>
+</article>
+<article>
+<figure><img src="img/sunday.jpg" width="1300" height="867" loading="lazy" alt="People queue under umbrellas to look at the Sun through telescopes in front of an old ITB hall"><figcaption>Looking at the Sun, safely, on the ITB campus.</figcaption></figure>
+<div><h3>I bring people along</h3>
+<p>I lead the Astronomy and Society Series, which takes astronomy out of the lecture room.</p>
+<p>I am also part of the Lampung Cultural Unit at ITB. It keeps a piece of home close when home is an island away.</p></div>
+</article>
+</div></section>
+
+<section class="night" id="photos"><div class="w">
+<h2>Out with a camera</h2>
+<div class="pics" id="pics">
+<button type="button" data-c="The VLBI telescope at Bosscha with Orion on the right"><img src="img/hero.jpg" loading="lazy" alt="Radio telescope dish at night with the stars of Orion"></button>
+<button type="button" data-c="Milky Way over a hillside trail, August 2024"><img src="img/trail.jpg" loading="lazy" alt="Person with a backpack and a light on a hillside under the Milky Way"></button>
+<button type="button" data-c="The telescope at half past three in the morning, November 2026"><img src="img/night.jpg" loading="lazy" alt="Radio telescope lit in warm light under a grey starry sky"></button>
+<button type="button" data-c="Fishing boats before sunset at Labuhan Jukung, Krui, Lampung, May 2025"><img src="img/krui.jpg" loading="lazy" alt="Low golden sun over the sea with two small fishing boats"></button>
+</div>
+</div></section>
+
+<section class="cv" id="cv"><div class="w">
+<div class="top"><h2>The full CV</h2><a class="btn" href="Fahmi_Aziz_Firmansyah_CV.pdf">Get it as a PDF</a></div>
+<details class="part" open><summary><h3>Education</h3></summary><ul>
+<li><time>2023 to 2027</time><div>BSc in Astronomy, Institut Teknologi Bandung<small>Expected 2027. Thesis with Prof. Taufiq Hidayat.</small></div></li>
+<li><time>2020 to 2023</time><div>SMA Swasta Al-Kautsar Bandar Lampung, Science</div></li></ul></details>
+<details class="part" open><summary><h3>Research</h3></summary><ul>
+<li><time>2027</time><div>Future Research Talent fellow, Australian National University<small>Tully–Fisher distances from the WALLABY HI survey. July to September.</small></div></li>
+<li><time>2027</time><div>Research assistant, ITB-Bosscha VLBI Station<small>Interference monitoring and mitigation. January to June.</small></div></li>
+<li><time>2026</time><div>Radio interference mitigation for the ITB-Bosscha VLBI Station<small>Bachelor thesis. Site surveys, a fixed point model and FPGA firmware blocks, checked against the model and not yet run on hardware.</small></div></li>
+<li><time>2025 to 2026</time><div>Star formation in galaxy groups up to redshift 3.7<small>JWST COSMOS-Web catalogues, ITB and Harvard CfA collaboration.</small></div></li>
+<li><time>2025 to 2026</time><div>Photometry of comet C/2022 E3 (ZTF), stellar models with MESA, solar observation</div></li>
+<li><time>2024 to 2025</time><div>Eclipsing binaries with the Thai Robotic Telescopes<small>92 times of minima, including the first published for MV Car and V0604 Car.</small></div></li></ul></details>
+<details class="part" open><summary><h3>Papers and talks</h3></summary><ul>
+<li><time>Submitted</time><div>Limits of Radio Frequency Interference Mitigation at a Broadband Geodetic VLBI Station: A Site Survey and Bit-true Design Study for the ITB-Bosscha VLBI Station<small>F. A. Firmansyah and T. Hidayat. Submitted to PASP. <a href="https://doi.org/10.5281/zenodo.25458211">Code and data</a></small></div></li>
+<li><time>2026</time><div>Time of Minima Analysis of Eclipsing Binaries MV Car, V0604 Car, AD Cnc, MQ Cnc, and KV Gem<small>E. I. Akbar, A. T. Mandala, N. F. Nurindra, F. A. Firmansyah, A. S. Chandradewani, et al. J. Phys. Conf. Ser. 3234(1), 012012.</small></div></li>
+<li><time>Talk, 2026</time><div>Site Surveys, Design, and Firmware Verification of Phase-Preserving Radio Frequency Interference Mitigation for the ITB-Bosscha VGOS Station<small>SEAAN Meeting, Kuala Lumpur.</small></div></li>
+<li><time>ICSSTI 2026</time><div>Design and Bit-True Simulation of a Phase-Preserving Real-Time RFI Mitigation System for the ITB-Bosscha VGOS Radio Telescope</div></li>
+<li><time>Poster, 2025</time><div>Star Formation and Quenching in COSMOS Groups: Environmental Trends beyond z&nbsp;~&nbsp;2<small>15th SEAAN Meeting.</small></div></li></ul></details>
+<details class="part" open><summary><h3>Teaching and community</h3></summary><ul>
+<li><time>Since 2026</time><div>Practicum assistant, ITB Astronomy</div></li>
+<li><time>2025</time><div>DEBUT, ITB community service team<small>University outreach at SMAN 1 Karya Penggawa and SMAN 1 Liwa, Lampung.</small></div></li>
+<li><time>Since 2024</time><div>Chief Executive, Astronomy and Society Series</div></li>
+<li><time>Since 2023</time><div>Body Representative Staff, Lampung Cultural Unit of ITB</div></li>
+<li><time>2023 to 2024</time><div>Head of the Astronomy Scientific Group, National Sciences Students Association of Indonesia</div></li>
+<li><time>Since 2021</time><div>Astronomy olympiad coach</div></li></ul></details>
+<details class="part" open><summary><h3>Awards</h3></summary><ul>
+<li><time>2027</time><div>Vatican Observatory Summer School, selected participant</div></li>
+<li><time>2026</time><div>ANU Future Research Talent Award, AUD 8,500</div></li>
+<li><time>2024</time><div>Student Campus Ambassador, Institut Teknologi Bandung</div></li>
+<li><time>2023</time><div>Community Achievement Excellence Scholarship</div></li>
+<li><time>2022</time><div>Gold medal, National Science Olympiad in Astronomy</div></li>
+<li><time>2022</time><div>First place, National Astronomy Competition, Institut Teknologi Sumatera</div></li></ul></details>
+<details class="part" open><summary><h3>Tools and languages</h3></summary><ul>
+<li><time>Software</time><div>Python, MATLAB, Simulink, IRAF, AstroImageJ, MESA, LaTeX, and RASX, my own package for radio surveys</div></li>
+<li><time>Hardware</time><div>CASPER, Vivado, Model Composer, FieldFox, Spectran</div></li>
+<li><time>Languages</time><div>Indonesian (native), English (professional), Mandarin (elementary)</div></li></ul></details>
+</div></section>
+</main>
+
+<footer id="hello"><div class="w">
+<div><h2>Come say hello</h2>
+<a class="mail" href="mailto:fahmiazizfirmansyah@gmail.com">fahmiazizfirmansyah@gmail.com</a>
+<div class="l"><button id="copy" type="button">Copy email</button><a href="https://www.linkedin.com/in/fahmiazizfirmansyah">LinkedIn</a><a href="https://orcid.org/0009-0009-1341-0707">ORCID</a><span>Bandung, Indonesia</span></div></div>
+<img src="img/jacket.jpg" width="1000" height="1312" loading="lazy" alt="Fahmi with arms crossed in a light blue student jacket with pins">
+</div></footer>
+
+<dialog id="box" aria-label="Photo"><img alt=""><div><span></span><button type="button">Close</button></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const add=(p,t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return p.appendChild(e)};
+
+// Tap the sky: each tap adds a star, joined to the last one.
+const sky=$('sky'),sv=sky.querySelector('svg');let pts=[];
+sky.addEventListener('click',e=>{
+  if(e.target.closest('button'))return;
+  const b=sky.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,q=pts.at(-1);
+  if(q)add(sv,'line',{x1:q[0],y1:q[1],x2:x,y2:y,stroke:'#fff','stroke-opacity':.65,'stroke-width':1.5});
+  add(sv,'circle',{cx:x,cy:y,r:3+Math.random()*3,fill:'#ffe3a1'});
+  pts.push([x,y]);
+  $('count').textContent=pts.length+(pts.length===1?' star':' stars')+(pts.length>11?'. You see the problem':'');
+  $('wipe').hidden=false;
+});
+const wipe=()=>{pts=[];sv.replaceChildren();$('count').textContent='Tap the sky and count with me';$('wipe').hidden=true};
+$('wipe').addEventListener('click',wipe);
+let sw=innerWidth;
+
+// Run once when an element scrolls into view.
+const once=(els,f,m)=>{const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){f(e.target);o.unobserve(e.target)}}),{threshold:m});els.forEach(e=>o.observe(e))};
+const pics=document.querySelectorAll('.do figure img,.pics img');
+pics.forEach(p=>p.classList.add('see'));
+document.querySelectorAll('.stars li').forEach((l,i)=>l.style.setProperty('--n',i));
+$('stars').classList.add('wait');
+
+// A plan becomes a filled star once its date has passed.
+document.querySelectorAll('.stars .next').forEach(l=>{if(new Date()>=new Date(l.dataset.from))l.classList.remove('next')});
+
+// Join the places into a constellation. Dashed means it has not happened yet.
+const ol=$('stars'),ln=document.createElementNS(NS,'svg');ln.setAttribute('aria-hidden','true');ol.prepend(ln);
+const join=()=>{
+  const b=ol.getBoundingClientRect(),li=[...ol.querySelectorAll('li')];
+  const c=li.map(l=>{const r=l.querySelector('i').getBoundingClientRect();return[r.left+r.width/2-b.left,r.top+r.height/2-b.top]});
+  ln.replaceChildren();
+  c.slice(1).forEach((p,i)=>{
+    const q=c[i],d=Math.hypot(p[0]-q[0],p[1]-q[1]),u=[(p[0]-q[0])/d*17,(p[1]-q[1])/d*17];
+    add(ln,'line',{x1:q[0]+u[0],y1:q[1]+u[1],x2:p[0]-u[0],y2:p[1]-u[1],stroke:'#f0bd4e','stroke-width':1.5,style:`--n:${i};--d:${d-34}`,'stroke-dasharray':li[i+1].classList.contains('next')?'3 7':d-34});
+  });
+};
+const ro=new ResizeObserver(join);ro.observe(ol);
+once([ol],e=>e.classList.remove('wait'),.25);
+// Watch the parent: a fully clipped image never counts as visible.
+once([...pics].map(p=>p.parentElement),e=>e.querySelector('.see').classList.add('in'),.15);
+addEventListener('resize',()=>{if(innerWidth!==sw){sw=innerWidth;wipe()}});
+
+// On phones the CV opens one part at a time. Wide screens always show all of it.
+const parts=[...document.querySelectorAll('.part')],small=matchMedia('screen and (max-width:760px)');
+const fold=()=>parts.forEach((p,i)=>{p.open=!small.matches||i===0;p.querySelector('summary').tabIndex=small.matches?0:-1});
+small.addEventListener('change',fold);fold();
+addEventListener('beforeprint',()=>parts.forEach(p=>p.open=true));addEventListener('afterprint',fold);
+
+// Photos
+const box=$('box');
+$('pics').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  const i=b.querySelector('img'),o=box.querySelector('img');o.src=i.src;o.alt=i.alt;
+  box.querySelector('span').textContent=b.dataset.c;box.showModal()});
+box.addEventListener('click',e=>{if(e.target===box||e.target.closest('button'))box.close()});
+
+const nav=document.querySelector('nav'),as=[...nav.querySelectorAll('a')];
+const place=()=>{
+  nav.classList.toggle('on',scrollY>innerHeight*.75);
+  let cur=null;for(const a of as)if($(a.hash.slice(1)).getBoundingClientRect().top<innerHeight*.4)cur=a;
+  if(scrollY>9&&innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=as.at(-1);
+  as.forEach(a=>a===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+};
+addEventListener('scroll',place,{passive:true});place();
+
+$('copy').addEventListener('click',async e=>{const b=e.currentTarget;
+  try{await navigator.clipboard.writeText('fahmiazizfirmansyah@gmail.com');b.textContent='Copied'}catch{getSelection().selectAllChildren(document.querySelector('.mail'));b.textContent=document.execCommand('copy')?'Copied':'Selected, press copy'}
+  setTimeout(()=>b.textContent='Copy email',2200)});
+}
+</script>
+</body>
+</html>
