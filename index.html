@@ -306,6 +306,9 @@ const join=()=>{
 };
 const ro=new ResizeObserver(join);ro.observe(ol);
 once([ol],e=>e.classList.remove('wait'),.25);
+// A clipped image is invisible to lazy loading, so start each download well before it is needed.
+const early=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelector('.see').loading='eager';early.unobserve(e.target)}}),{rootMargin:'1200px 0px'});
+pics.forEach(p=>early.observe(p.parentElement));
 // Watch the parent: a fully clipped image never counts as visible.
 once([...pics].map(p=>p.parentElement),e=>e.querySelector('.see').classList.add('in'),.15);
 addEventListener('resize',()=>{if(innerWidth!==sw){sw=innerWidth;wipe()}});
